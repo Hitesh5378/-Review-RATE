@@ -1,0 +1,148 @@
+.company-list-page {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+.content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 30px 40px;
+}
+
+.search-filter-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 30px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.search-filters {
+  display: flex;
+  gap: 15px;
+  align-items: flex-end;
+}
+
+.city-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.city-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  margin: 0;
+}
+
+.city-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.city-input {
+  padding: 12px 40px 12px 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 14px;
+  width: 300px;
+  outline: none;
+  background-color: #ffffff;
+  color: #333;
+  transition: border-color 0.2s;
+}
+
+.city-input:focus {
+  border-color: #7b2cbf;
+}
+
+.location-icon-input {
+  position: absolute;
+  right: 12px;
+  pointer-events: none;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.find-company-btn,
+.add-company-btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(135deg, #a855f7 0%, #7b2cbf 100%);
+  color: #ffffff;
+  transition: transform 0.2s, box-shadow 0.2s;
+  white-space: nowrap;
+  height: fit-content;
+}
+
+.find-company-btn:hover,
+.add-company-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(123, 44, 191, 0.3);
+}
+
+.find-company-btn:active,
+.add-company-btn:active {
+  transform: translateY(0);
+}
+
+.sort-section {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.sort-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  margin: 0;
+}
+
+.sort-dropdown {
+  padding: 12px 35px 12px 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  cursor: pointer;
+  appearance: none;
+  background-color: #ffffff;
+  color: #333;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23333' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 12px;
+  transition: border-color 0.2s;
+}
+
+.sort-dropdown:hover {
+  border-color: #7b2cbf;
+}
+
+.sort-dropdown:focus {
+  border-color: #7b2cbf;
+}
+
+.result-count {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.companies-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
